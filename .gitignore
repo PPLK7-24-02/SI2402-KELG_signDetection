@@ -1,0 +1,19 @@
+# Virtual Environments
+.venv/
+.venv311/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Datasets & Large CSVs (if you prefer to store them locally or handle via DVC)
+# hand_sign_dataset.csv
+
+# IDE / OS specific
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
