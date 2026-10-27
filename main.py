@@ -1,4 +1,3 @@
-
 from anti_spam import CameraAntiSpam
 
 import cv2
