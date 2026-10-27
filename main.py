@@ -1,10 +1,7 @@
 from anti_spam import CameraAntiSpam
-
 import cv2
 import mediapipe as mp
 import math
-
-
 # ==========================================
 # KONFIGURASI SAFE SPACE
 # ==========================================
@@ -152,7 +149,6 @@ def detect_letter_b(points):
 
     return fingers_together
 
-
 # ==========================================
 # PROGRAM UTAMA
 # ==========================================
@@ -201,7 +197,6 @@ def main():
                 print("Gagal membaca webcam.")
                 break
 
-            # Membuat tampilan seperti cermin.
             frame = cv2.flip(frame, 1)
 
             rgb = cv2.cvtColor(
@@ -370,7 +365,6 @@ def main():
     cv2.destroyAllWindows()
 
     print("Program selesai.")
-
 
 if __name__ == "__main__":
     main()

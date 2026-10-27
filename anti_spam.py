@@ -3,7 +3,7 @@ class CameraAntiSpam:
     def __init__(
         self,
         stable_seconds=2.0,
-        cooldown_seconds=30.0,
+        cooldown_seconds=15.0,
         reset_seconds=1.0,
     ):
         self.stable_seconds = stable_seconds
@@ -38,15 +38,10 @@ class CameraAntiSpam:
 
             return False
 
-        # Isyarat terdeteksi lagi.
         self.not_detected_since = None
-
-        # Jangan kirim event baru jika kejadian sebelumnya
-        # masih aktif.
         if self.event_active:
             return False
 
-        # Mulai menghitung durasi deteksi stabil.
         if self.detected_since is None:
             self.detected_since = now
 
@@ -56,8 +51,7 @@ class CameraAntiSpam:
         # Terapkan cooldown per kamera.
         if now - self.last_sent_at < self.cooldown_seconds:
             return False
-
-        # Tandai event sebagai aktif sebelum mengirim.
+        
         self.event_active = True
         self.last_sent_at = now
 
