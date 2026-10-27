@@ -1,6 +1,4 @@
 import time
-
-
 class CameraAntiSpam:
     def __init__(
         self,
