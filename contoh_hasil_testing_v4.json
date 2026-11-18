@@ -1,0 +1,9 @@
+{
+  "input": "samples/Testing video FR-14 US-19.mp4",
+  "event_count": 3,
+  "events": [
+    {"time_seconds": 3.272, "person_id": 4, "hand": "L", "score": 0.92, "event_type": "POTENTIAL_SIBI_B_REVIEW", "verified": false},
+    {"time_seconds": 9.082, "person_id": 4, "hand": "R", "score": 0.875, "event_type": "POTENTIAL_SIBI_B_REVIEW", "verified": false},
+    {"time_seconds": 13.823, "person_id": 4, "hand": "L", "score": 0.933, "event_type": "POTENTIAL_SIBI_B_REVIEW", "verified": false}
+  ]
+}

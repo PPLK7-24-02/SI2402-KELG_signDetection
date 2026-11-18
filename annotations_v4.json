@@ -1,0 +1,9 @@
+{
+  "description": "US-19 initial positive windows based on three user-verified V4 gesture events. Windows are approximate and MUST be checked against footage; they are ground truth for evaluation only, never hardcoded detection rules.",
+  "coverage": {"full_video_reviewed": false},
+  "intervals": [
+    {"id": "B-01", "start": 3.02, "end": 3.52, "gesture": "B", "person_id": 4, "hand": "L"},
+    {"id": "B-02", "start": 8.83, "end": 9.33, "gesture": "B", "person_id": 4, "hand": "R"},
+    {"id": "B-03", "start": 13.57, "end": 14.07, "gesture": "B", "person_id": 4, "hand": "L"}
+  ]
+}

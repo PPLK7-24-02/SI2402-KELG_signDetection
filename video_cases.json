@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {
+      "id": "TC-V01-positive-CCTV",
+      "video": "samples/Testing video FR-14 US-19.mp4",
+      "mode": "ml",
+      "model": "hand_sign_b_model_v2.joblib",
+      "scan": "tiled",
+      "rotations": [0, 90],
+      "expected_alerts": 1
+    }
+  ]
+}

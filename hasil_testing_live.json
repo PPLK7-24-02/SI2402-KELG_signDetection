@@ -1,0 +1,12 @@
+{
+  "source": "samples/Testing video FR-14 US-19.mp4",
+  "source_type": "video",
+  "mode": "v4_live_analysis",
+  "processed_source_frames": 37,
+  "ai_processed_frames": 10,
+  "event_count": 0,
+  "events": [],
+  "trained_model": false,
+  "verified_events": 0,
+  "note": "Candidate gestures only, human review required. Analysis playback can be slower than 1x. Realtime playback may miss gestures."
+}

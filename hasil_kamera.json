@@ -1,0 +1,20 @@
+{
+  "camera": "0",
+  "mode": "v4_live_camera",
+  "processed_ai_frames": 756,
+  "event_count": 1,
+  "events": [
+    {
+      "time_seconds": 31.406,
+      "person_id": 8,
+      "hand": "R",
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "score": 0.943,
+      "method": "v4_live_pose_wrist_landmark_geometry_temporal"
+    }
+  ],
+  "trained_model": false,
+  "verified_events": 0,
+  "note": "Unverified candidates only. Live CPU inference may be slower than camera FPS. Saved MP4 contains analyzed frames at nominal 10 FPS."
+}

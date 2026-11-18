@@ -12,15 +12,15 @@ class CameraAntiSpam:
 
         self.detected_since = None
         self.not_detected_since = None
-        self.last_sent_at = 0.0
+        self.last_sent_at = float("-inf")
         self.event_active = False
 
-    def update(self, is_detected):
+    def update(self, is_detected, now=None):
         """
         Dipanggil berulang kali setiap frame kamera.
         Return True hanya ketika event baru boleh dipicu.
         """
-        now = time.monotonic()
+        now = time.monotonic() if now is None else now
 
         if not is_detected:
             self.detected_since = None
