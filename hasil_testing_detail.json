@@ -1,0 +1,32 @@
+{
+  "video": "samples\\Testing video FR-14 US-19.mp4",
+  "output": "hasil_testing_detail.mp4",
+  "processed_frames": 709,
+  "input_fps": 59.900490220518144,
+  "events": [
+    {
+      "time_seconds": 0.534,
+      "type": "POTENTIAL_B_REVIEW",
+      "source": "geometry_heuristic"
+    },
+    {
+      "time_seconds": 3.539,
+      "type": "POTENTIAL_B_REVIEW",
+      "source": "geometry_heuristic"
+    },
+    {
+      "time_seconds": 6.544,
+      "type": "POTENTIAL_B_REVIEW",
+      "source": "geometry_heuristic"
+    },
+    {
+      "time_seconds": 9.549,
+      "type": "POTENTIAL_B_REVIEW",
+      "source": "geometry_heuristic"
+    }
+  ],
+  "event_count": 4,
+  "method": "YOLO pose wrist ROI + MediaPipe + geometry heuristic",
+  "model_trained": false,
+  "limitations": "Same-video classification is not an accuracy evaluation; manual review needed."
+}

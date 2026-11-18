@@ -1,0 +1,18 @@
+{
+  "dataset": "hand_sign_dataset.csv",
+  "valid_rows": 100,
+  "columns": 64,
+  "labels": {
+    "B": 100,
+    "NOT_B": 0
+  },
+  "invalid_rows": 0,
+  "duplicates": 0,
+  "training_ready": false,
+  "issues": [
+    "Hanya satu kelas B, tidak ada NOT_B",
+    "Dataset hanya landmark bukan gambar; tidak dapat melatih ulang detektor tangan MediaPipe",
+    "Data asal gambar CCTV berbeda dari distribusi webcam; butuh contoh ROI CCTV"
+  ],
+  "note": "Audit dari CSV yang diunggah; belum ada file MP4 asli yang dapat digunakan untuk latihan atau evaluasi real."
+}

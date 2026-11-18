@@ -1,0 +1,60 @@
+{
+  "status": "NEEDS_FULL_VIDEO_REVIEW",
+  "annotated_windows_all_matched": true,
+  "scope": "partial_annotations",
+  "metrics": {
+    "tp": 3,
+    "fp": null,
+    "fn": 0,
+    "precision": null,
+    "recall_on_annotated_intervals": 1.0,
+    "f1": null,
+    "unreviewed_event_count": 0
+  },
+  "matched": [
+    {
+      "annotation_id": "B-01",
+      "event_index": 0,
+      "event_time": 3.272,
+      "annotated_window": [
+        3.02,
+        3.52
+      ],
+      "person_id": 4,
+      "hand": "L",
+      "score": 0.92
+    },
+    {
+      "annotation_id": "B-02",
+      "event_index": 1,
+      "event_time": 9.082,
+      "annotated_window": [
+        8.83,
+        9.33
+      ],
+      "person_id": 4,
+      "hand": "R",
+      "score": 0.875
+    },
+    {
+      "annotation_id": "B-03",
+      "event_index": 2,
+      "event_time": 13.823,
+      "annotated_window": [
+        13.57,
+        14.07
+      ],
+      "person_id": 4,
+      "hand": "L",
+      "score": 0.933
+    }
+  ],
+  "missed_annotations": [],
+  "unmatched_events": [],
+  "settings": {
+    "tolerance_seconds": 0.25,
+    "identity_mode": "strict",
+    "full_video_reviewed": false
+  },
+  "notice": "Partial annotations: unmatched detections are UNREVIEWED, NOT established false positives. Precision and PASS/FAIL require a complete annotation review."
+}

@@ -1,0 +1,153 @@
+{
+  "input": "samples\\Testing video FR-14 US-19.mp4",
+  "output": "C:\\Users\\ROG\\Downloads\\Me As Mahasiswa Tel-U\\SEMESTER 5\\PROJECT PERANGKAT LUNAK\\TUBES\\PROJECT\\safe-space-hand_detection\\hasil_testing.mp4",
+  "processed_frames": 1108,
+  "source_fps": 59.900490220518144,
+  "event_count": 20,
+  "events": [
+    {
+      "time_seconds": 0.334,
+      "person_id": 1,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 0.467,
+      "person_id": 4,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 1.202,
+      "person_id": 6,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 1.803,
+      "person_id": 5,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 4.341,
+      "person_id": 1,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 5.676,
+      "person_id": 7,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 6.01,
+      "person_id": 3,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 6.01,
+      "person_id": 4,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 9.549,
+      "person_id": 13,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 10.684,
+      "person_id": 12,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 10.818,
+      "person_id": 3,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 12.487,
+      "person_id": 1,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 12.754,
+      "person_id": 17,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 14.157,
+      "person_id": 18,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 15.559,
+      "person_id": 20,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 16.494,
+      "person_id": 15,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 16.961,
+      "person_id": 22,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 16.961,
+      "person_id": 23,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 17.763,
+      "person_id": 3,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    },
+    {
+      "time_seconds": 17.963,
+      "person_id": 24,
+      "event_type": "POTENTIAL_SIBI_B_REVIEW",
+      "verified": false,
+      "method": "pose+wrist+geometry+temporal"
+    }
+  ],
+  "mode": "heuristic_v3_person_tracking",
+  "trained_model": false,
+  "automatic_pass_fail": false,
+  "note": "Potential alerts, not verified SIBI recognition. Same input video is not independent accuracy validation."
+}
