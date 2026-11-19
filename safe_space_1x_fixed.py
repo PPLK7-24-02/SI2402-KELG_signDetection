@@ -278,7 +278,7 @@ def hud(frame,now,boxes,hits,events,alert,kind,is_stale,source_width):
                 (0,190,255) if is_stale else (100,235,120),1)
     if alert and 0<=now-alert[0]<3:
         cv2.rectangle(frame,(0,panel_h),(w,panel_h+45),(0,0,175),-1)
-        cv2.putText(frame,f'POTENSI B - ORANG {alert[1]} TANGAN {alert[2]} - PERLU VERIFIKASI',
+        cv2.putText(frame,f'POTENSI HANDSIGN B - ORANG {alert[1]} TANGAN {alert[2]} - BANTUAN PERLU DI VERIFIKASI',
                     (8,panel_h+29),cv2.FONT_HERSHEY_SIMPLEX,.56,(255,255,255),2)
     return frame
 

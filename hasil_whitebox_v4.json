@@ -1,0 +1,104 @@
+{
+  "title": "SAFE SPACE US-19 V4 White-box Test",
+  "overall_status": "PASS",
+  "total_test_cases": 13,
+  "passed": 13,
+  "failed": 0,
+  "errors": 0,
+  "cases": [
+    {
+      "case_id": "TC-001",
+      "test_name": "test_001_synthetic_b_geometry",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-002",
+      "test_name": "test_002_non_b_geometry_rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-003",
+      "test_name": "test_003_invalid_landmarks_rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-004",
+      "test_name": "test_004_raised_wrist_accepted",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-005",
+      "test_name": "test_005_low_wrist_rejected",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-006",
+      "test_name": "test_006_short_burst_does_not_trigger",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-007",
+      "test_name": "test_007_sustained_b_evidence_triggers",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-008",
+      "test_name": "test_008_continuous_gesture_does_not_spam",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-009",
+      "test_name": "test_009_release_resets_active_latch",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-010",
+      "test_name": "test_010_cooldown_blocks_repeat_event",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-011",
+      "test_name": "test_011_new_event_allowed_after_release_and_cooldown",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-012",
+      "test_name": "test_012_person_tracker_keeps_id_for_same_person",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "case_id": "TC-013",
+      "test_name": "test_013_stale_person_track_is_removed",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "scope": [
+    "Synthetic B-like landmark geometry",
+    "Non-B geometry rejection",
+    "Landmark plausibility",
+    "Raised-wrist gate",
+    "Temporal hold and minimum evidence",
+    "Anti-spam active latch",
+    "Release reset",
+    "Cooldown",
+    "Person tracking identity and expiry"
+  ],
+  "limitations": [
+    "A PASS on synthetic B landmarks does not prove real-world SIBI B classification accuracy.",
+    "Real-video accuracy requires independently labelled B and non-B samples.",
+    "The algorithm describes POTENTIAL_SIBI_B_REVIEW candidates, not confirmed emergencies."
+  ]
+}
