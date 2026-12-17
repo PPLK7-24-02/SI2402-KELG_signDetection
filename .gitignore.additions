@@ -1,0 +1,6 @@
+.env
+outputs/api_outbox.sqlite3*
+__pycache__/
+outputs/api_outbox_*.sqlite3*
+outputs/*.json
+outputs/*.mp4

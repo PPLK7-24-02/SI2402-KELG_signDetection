@@ -1,0 +1,67 @@
+--- old/safe_space_1x_fixed.py
++++ new/safe_space_1x_fixed.py
+@@ -12,6 +12,8 @@
+ import cv2
+ import torch
+ 
++from api_client import ApiClient
++
+ from cctv_v4 import (
+     PersonTracker,
+     GestureState,
+@@ -390,7 +392,7 @@
+ # AI WORKER
+ # ============================================================
+ 
+-def ai_worker(a, mailbox, analysis):
++def ai_worker(a, mailbox, analysis, api=None):
+ 
+     hands = None
+ 
+@@ -543,6 +545,8 @@
+                         }
+ 
+                         events.append(evt)
++                        if api is not None:
++                            api.enqueue(evt, st.samples)
+ 
+                         last_alert = (
+                             now,
+@@ -868,6 +872,10 @@
+     mailbox = Mailbox()
+     analysis = Analysis()
+ 
++    api = ApiClient.from_env(kind)
++    if api is not None:
++        api.start()
++
+     cv2.setNumThreads(2)
+ 
+     print(
+@@ -878,7 +886,7 @@
+ 
+     ai_thread = threading.Thread(
+         target=ai_worker,
+-        args=(a, mailbox, analysis),
++        args=(a, mailbox, analysis, api),
+         daemon=True
+     )
+ 
+@@ -891,6 +899,8 @@
+         analysis.stop = True
+         mailbox.close()
+         ai_thread.join(timeout=3)
++        if api is not None:
++            api.close()
+ 
+         raise SystemExit(
+             "Gagal memuat AI: " + analysis.error
+@@ -1087,6 +1097,8 @@
+         mailbox.close()
+ 
+         ai_thread.join(timeout=3)
++        if api is not None:
++            api.close()
+ 
+         if writer is not None:
+             writer.release()

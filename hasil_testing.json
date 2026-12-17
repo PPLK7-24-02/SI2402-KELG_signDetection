@@ -1,30 +1,21 @@
 {
-  "source": "samples/Testing video FR-14 US-19.mp4",
-  "source_type": "video",
+  "source": "0",
+  "source_type": "camera",
   "mode": "v4_async_dual_source",
-  "event_count": 2,
+  "event_count": 1,
   "events": [
     {
-      "time_seconds": 11.571,
-      "person_id": 8,
+      "time_seconds": 8.969,
+      "person_id": 1,
       "hand": "R",
       "event_type": "POTENTIAL_SIBI_B_REVIEW",
-      "score": 0.902,
-      "verified": false,
-      "method": "v4_async_pose_wrist_geometry_temporal"
-    },
-    {
-      "time_seconds": 13.975,
-      "person_id": 2,
-      "hand": "L",
-      "event_type": "POTENTIAL_SIBI_B_REVIEW",
-      "score": 0.933,
+      "score": 0.916,
       "verified": false,
       "method": "v4_async_pose_wrist_geometry_temporal"
     }
   ],
-  "ai_processed_frames": 111,
-  "displayed_frames": 401,
+  "ai_processed_frames": 3977,
+  "displayed_frames": 4258,
   "trained_model": false,
   "verified_events": 0,
   "note": "One V4 detector with different sources. Async processing can miss gestures; use cctv_v4.py offline for full coverage. Saved display MP4 may have dropped frames."
